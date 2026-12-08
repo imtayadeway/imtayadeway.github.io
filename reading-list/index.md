@@ -5,12 +5,12 @@ title: Reading List
 
 ### Currently Reading
 
-- [Shakespeare's Sonnets: Revised Edition], by William Shakespeare
 - [My Favorite Thing is Monsters], by Emil Ferris
 - [The Journey of Crazy Horse: A Lakota History], by Joseph M. Marshall III
 
 ### 2026
 
+- [Shakespeare's Sonnets: Revised Edition], by William Shakespeare
 - [Not Today, Celeste! A Dog's Tale about Her Human's Depression], by Liza Stevens
 - [San Francisco Poems], by Lawrence Felinghetti
 - [Processing: 100 Comics That Got Me Through It], by Tara Booth
