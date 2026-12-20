@@ -10,6 +10,7 @@ title: Reading List
 
 ### 2026
 
+- [Erotic Art Photography], by Alexandre Dupouy
 - [Shakespeare's Sonnets: Revised Edition], by William Shakespeare
 - [Not Today, Celeste! A Dog's Tale about Her Human's Depression], by Liza Stevens
 - [San Francisco Poems], by Lawrence Felinghetti
@@ -136,6 +137,7 @@ title: Reading List
 [Drive Here and Devastate Me]: https://writebloody.com/collections/queer-lit/products/drive-here-and-devastate-me
 [Ducks, Newburyport]: https://www.biblioasis.com/shop/fiction/ducks-newburyport/
 [Electric Michelangelo]: http://www.sarahhallauthor.com/electric.htm
+[Erotic Art Photography]: https://www.parkstone-international.com/detail/12/erotic-art-photography/2
 [Fighting Fascism: How to Struggle and How to Win]: https://www.haymarketbooks.org/books/1088-fighting-fascism
 [Fracas]: https://www.hangingloosepress.com/book/fracas/
 [Get Out Your Hankies]: https://uncivilizedbooks.com/get-out-your-hankies/
