@@ -10,6 +10,7 @@ title: Reading List
 
 ### 2026
 
+- [1000 Nudes. A History of Erotic Photography from 1839-1939]
 - [Erotic Art Photography], by Alexandre Dupouy
 - [Shakespeare's Sonnets: Revised Edition], by William Shakespeare
 - [Not Today, Celeste! A Dog's Tale about Her Human's Depression], by Liza Stevens
@@ -128,6 +129,7 @@ title: Reading List
 [getting clojure review]: {{ site.base_url }}{% post_url 2018-02-19-getting-clojure-review %}
 [mason & dixon review]: {{ site.base_url }}{% post_url 2021-01-13-mason-and-dixon %}
 
+[1000 Nudes. A History of Erotic Photography from 1839-1939]: https://www.taschen.com/en/books/sex/05423/1000-nudes-a-history-of-erotic-photography-from-1839-1939/
 [After the Witch Hunt]: https://www.meganfalley.com/product-page/after-the-witch-hunt
 [Amsterdam Photos]: https://www.ideabooks.nl/9789464460353-robby-mueller-amsterdam-photos
 [Bad]: https://electricliterature.com/i-call-all-my-exes-darren-5c28cec10e7b
