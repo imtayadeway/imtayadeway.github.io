@@ -6,10 +6,10 @@ title: Reading List
 ### Currently Reading
 
 - [My Favorite Thing is Monsters], by Emil Ferris
-- [The Journey of Crazy Horse: A Lakota History], by Joseph M. Marshall III
 
 ### 2026
 
+- [The Journey of Crazy Horse: A Lakota History], by Joseph M. Marshall III
 - [1000 Nudes. A History of Erotic Photography from 1839-1939]
 - [Erotic Art Photography], by Alexandre Dupouy
 - [Shakespeare's Sonnets: Revised Edition], by William Shakespeare
