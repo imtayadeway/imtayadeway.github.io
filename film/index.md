@@ -5,6 +5,7 @@ title: Film
 
 ### 2026
 
+- In No Great Hurry: 13 Lessons in Life with Saul Leiter (2013)
 - Něco z Alenky (Something from Alice) (1988)
 - Ansel Adams: A Documentary Film (2002)
 - NAZA (2026)
